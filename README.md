@@ -28,6 +28,23 @@ game. A **7-day AV3 trial** is also available inside the game.
 Make in India: **Indian Drones** shows Indian brands and their drones, and the **Drone Builder**
 builds and flies a drone from Indian components (AV3).
 
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/v4-home.jpg" alt="Home screen"><br><sub><b>Home screen.</b> One button for each feature, the Pilot Skills Test on top.</sub></td>
+    <td width="50%"><img src="screenshots/v4-fpv-racing-menu.jpg" alt="FPV Racing menu"><br><sub><b>FPV Racing.</b> Learning and Advanced levels, drone class, laps and best times.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/v4-fpv-advanced-slalom.jpg" alt="FPV Advanced race in the Voltair Arena"><br><sub><b>Advanced race.</b> Acro flying through the Voltair Arena with a guide line.</sub></td>
+    <td width="50%"><img src="screenshots/v4-animated-lesson.jpg" alt="Animated theory lesson"><br><sub><b>Lessons.</b> Animated theory with diagrams, as in Basic Principles of Flight.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/v4-dgca-course.jpg" alt="DGCA RPC course"><br><sub><b>DGCA course (AV3).</b> The Remote Pilot Certificate course, graded A to E.</sub></td>
+    <td width="50%"><img src="screenshots/v4-preflight-compass.jpg" alt="Pre-flight compass calibration"><br><sub><b>Pre-flight check.</b> A shorter compass calibration step, with four methods to choose from.</sub></td>
+  </tr>
+</table>
+
 ## New in V4.1.1
 
 - A simpler home screen: one button for each feature, the Pilot Skills Test on top.
